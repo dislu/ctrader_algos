@@ -1,0 +1,12 @@
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\halfhedgebot\halfhedgebot\obj\Debug\net6.0\halfhedgebot.csproj.AssemblyReference.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\halfhedgebot\halfhedgebot\obj\Debug\net6.0\halfhedgebot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\halfhedgebot\halfhedgebot\obj\Debug\net6.0\halfhedgebot.AssemblyInfoInputs.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\halfhedgebot\halfhedgebot\obj\Debug\net6.0\halfhedgebot.AssemblyInfo.cs
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\halfhedgebot\halfhedgebot\obj\Debug\net6.0\halfhedgebot.csproj.CoreCompileInputs.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\halfhedgebot\halfhedgebot\bin\Debug\net6.0\halfhedgebot.deps.json
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\halfhedgebot\halfhedgebot\bin\Debug\net6.0\halfhedgebot.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\halfhedgebot\halfhedgebot\bin\Debug\net6.0\halfhedgebot.pdb
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\halfhedgebot\halfhedgebot\obj\Debug\net6.0\halfhedgebot.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\halfhedgebot\halfhedgebot\obj\Debug\net6.0\refint\halfhedgebot.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\halfhedgebot\halfhedgebot\obj\Debug\net6.0\halfhedgebot.pdb
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\halfhedgebot\halfhedgebot\obj\Debug\net6.0\ref\halfhedgebot.dll

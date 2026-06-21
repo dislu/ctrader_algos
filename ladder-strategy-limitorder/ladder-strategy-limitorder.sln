@@ -1,0 +1,22 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30011.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ladder-strategy-limitorder", "ladder-strategy-limitorder\ladder-strategy-limitorder.csproj", "{97d78b88-fa5c-494c-8a3f-fcdb8cc24860}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{97d78b88-fa5c-494c-8a3f-fcdb8cc24860}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97d78b88-fa5c-494c-8a3f-fcdb8cc24860}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97d78b88-fa5c-494c-8a3f-fcdb8cc24860}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97d78b88-fa5c-494c-8a3f-fcdb8cc24860}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

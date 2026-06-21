@@ -1,0 +1,161 @@
+[
+  {
+    "Flags": "Robot",
+    "Guid": "00000000-0000-0000-0000-000000000000",
+    "Group": "Custom",
+    "FriendlyName": "SilverTrendBreakoutGridV5",
+    "ShortName": null,
+    "TypeName": "cAlgo.Robots.SilverTrendBreakoutGridV5",
+    "AssemblyName": "ladder-strategy-upgrade, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "TimeZone": "UTC",
+    "IsOverlay": false,
+    "IsPercentage": false,
+    "ScalePrecision": null,
+    "Levels": [],
+    "DefaultSymbolName": null,
+    "DefaultTimeFrame": null,
+    "Video": null,
+    "Lines": [],
+    "Clouds": [],
+    "Parameters": [
+      {
+        "MinValue": 1,
+        "MaxValue": 2147483647,
+        "Step": 1,
+        "DefaultValue": 10,
+        "ParameterType": "Integer",
+        "PropertyName": "MaxOrders",
+        "FriendlyName": "Max Orders per Side",
+        "GroupName": "Grid",
+        "IsValueVisibleInTitle": true,
+        "Description": ""
+      },
+      {
+        "MinValue": -1.7976931348623157E+308,
+        "MaxValue": 1.7976931348623157E+308,
+        "Step": 0.1,
+        "DefaultValue": 0.2,
+        "ParameterType": "Double",
+        "PropertyName": "GridStep",
+        "FriendlyName": "Grid Step (Price Units)",
+        "GroupName": "Grid",
+        "IsValueVisibleInTitle": true,
+        "Description": ""
+      },
+      {
+        "MinValue": 1.0,
+        "MaxValue": 1.7976931348623157E+308,
+        "Step": 0.1,
+        "DefaultValue": 1.3,
+        "ParameterType": "Double",
+        "PropertyName": "VolMultiplier",
+        "FriendlyName": "Volume Multiplier",
+        "GroupName": "Grid",
+        "IsValueVisibleInTitle": true,
+        "Description": ""
+      },
+      {
+        "DefaultValue": true,
+        "ParameterType": "Boolean",
+        "PropertyName": "UseSession",
+        "FriendlyName": "Enable Session Filter",
+        "GroupName": "Filters",
+        "IsValueVisibleInTitle": true,
+        "Description": ""
+      },
+      {
+        "DefaultValue": "07:00",
+        "ParameterType": "String",
+        "PropertyName": "StartTimeStr",
+        "FriendlyName": "Start UTC (HH:mm)",
+        "GroupName": "Filters",
+        "IsValueVisibleInTitle": true,
+        "Description": ""
+      },
+      {
+        "DefaultValue": "20:00",
+        "ParameterType": "String",
+        "PropertyName": "EndTimeStr",
+        "FriendlyName": "End UTC (HH:mm)",
+        "GroupName": "Filters",
+        "IsValueVisibleInTitle": true,
+        "Description": ""
+      },
+      {
+        "DefaultValue": true,
+        "ParameterType": "Boolean",
+        "PropertyName": "UseRsi",
+        "FriendlyName": "Enable RSI Momentum",
+        "GroupName": "Filters",
+        "IsValueVisibleInTitle": true,
+        "Description": ""
+      },
+      {
+        "MinValue": -1.7976931348623157E+308,
+        "MaxValue": 1.7976931348623157E+308,
+        "Step": 0.1,
+        "DefaultValue": 75.0,
+        "ParameterType": "Double",
+        "PropertyName": "RsiOB",
+        "FriendlyName": "RSI Overbought (No Buy)",
+        "GroupName": "Filters",
+        "IsValueVisibleInTitle": true,
+        "Description": ""
+      },
+      {
+        "MinValue": -1.7976931348623157E+308,
+        "MaxValue": 1.7976931348623157E+308,
+        "Step": 0.1,
+        "DefaultValue": 25.0,
+        "ParameterType": "Double",
+        "PropertyName": "RsiOS",
+        "FriendlyName": "RSI Oversold (No Sell)",
+        "GroupName": "Filters",
+        "IsValueVisibleInTitle": true,
+        "Description": ""
+      },
+      {
+        "MinValue": -1.7976931348623157E+308,
+        "MaxValue": 1.7976931348623157E+308,
+        "Step": 0.1,
+        "DefaultValue": 20.0,
+        "ParameterType": "Double",
+        "PropertyName": "TrailStart",
+        "FriendlyName": "Trail Start ($)",
+        "GroupName": "Protection",
+        "IsValueVisibleInTitle": true,
+        "Description": ""
+      },
+      {
+        "MinValue": -1.7976931348623157E+308,
+        "MaxValue": 1.7976931348623157E+308,
+        "Step": 0.1,
+        "DefaultValue": 50.0,
+        "ParameterType": "Double",
+        "PropertyName": "DropPercent",
+        "FriendlyName": "Profit Drop % (to Reset)",
+        "GroupName": "Protection",
+        "IsValueVisibleInTitle": true,
+        "Description": ""
+      },
+      {
+        "MinValue": -1.7976931348623157E+308,
+        "MaxValue": 1.7976931348623157E+308,
+        "Step": 0.1,
+        "DefaultValue": 100.0,
+        "ParameterType": "Double",
+        "PropertyName": "LossLimit",
+        "FriendlyName": "Hard Loss Limit ($)",
+        "GroupName": "Protection",
+        "IsValueVisibleInTitle": true,
+        "Description": ""
+      }
+    ],
+    "Capabilities": [],
+    "CustomAttributes": [],
+    "Sets": [],
+    "AddIndicatorsToChart": false,
+    "AdditionalInfoUrl": null,
+    "Bars": []
+  }
+]

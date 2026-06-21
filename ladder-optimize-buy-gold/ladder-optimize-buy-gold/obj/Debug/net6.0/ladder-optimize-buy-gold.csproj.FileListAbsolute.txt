@@ -1,0 +1,12 @@
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-optimize-buy-gold\ladder-optimize-buy-gold\bin\Debug\net6.0\ladder-optimize-buy-gold.deps.json
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-optimize-buy-gold\ladder-optimize-buy-gold\bin\Debug\net6.0\ladder-optimize-buy-gold.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-optimize-buy-gold\ladder-optimize-buy-gold\bin\Debug\net6.0\ladder-optimize-buy-gold.pdb
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-optimize-buy-gold\ladder-optimize-buy-gold\obj\Debug\net6.0\ladder-optimize-buy-gold.csproj.AssemblyReference.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-optimize-buy-gold\ladder-optimize-buy-gold\obj\Debug\net6.0\ladder-optimize-buy-gold.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-optimize-buy-gold\ladder-optimize-buy-gold\obj\Debug\net6.0\ladder-optimize-buy-gold.AssemblyInfoInputs.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-optimize-buy-gold\ladder-optimize-buy-gold\obj\Debug\net6.0\ladder-optimize-buy-gold.AssemblyInfo.cs
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-optimize-buy-gold\ladder-optimize-buy-gold\obj\Debug\net6.0\ladder-optimize-buy-gold.csproj.CoreCompileInputs.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-optimize-buy-gold\ladder-optimize-buy-gold\obj\Debug\net6.0\ladder-optimize-buy-gold.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-optimize-buy-gold\ladder-optimize-buy-gold\obj\Debug\net6.0\refint\ladder-optimize-buy-gold.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-optimize-buy-gold\ladder-optimize-buy-gold\obj\Debug\net6.0\ladder-optimize-buy-gold.pdb
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-optimize-buy-gold\ladder-optimize-buy-gold\obj\Debug\net6.0\ref\ladder-optimize-buy-gold.dll

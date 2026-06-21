@@ -1,0 +1,12 @@
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgedBreakout-Silver\HedgedBreakout-Silver\obj\Debug\net6.0\HedgedBreakout-Silver.csproj.AssemblyReference.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgedBreakout-Silver\HedgedBreakout-Silver\obj\Debug\net6.0\HedgedBreakout-Silver.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgedBreakout-Silver\HedgedBreakout-Silver\obj\Debug\net6.0\HedgedBreakout-Silver.AssemblyInfoInputs.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgedBreakout-Silver\HedgedBreakout-Silver\obj\Debug\net6.0\HedgedBreakout-Silver.AssemblyInfo.cs
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgedBreakout-Silver\HedgedBreakout-Silver\obj\Debug\net6.0\HedgedBreakout-Silver.csproj.CoreCompileInputs.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgedBreakout-Silver\HedgedBreakout-Silver\bin\Debug\net6.0\HedgedBreakout-Silver.deps.json
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgedBreakout-Silver\HedgedBreakout-Silver\bin\Debug\net6.0\HedgedBreakout-Silver.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgedBreakout-Silver\HedgedBreakout-Silver\bin\Debug\net6.0\HedgedBreakout-Silver.pdb
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgedBreakout-Silver\HedgedBreakout-Silver\obj\Debug\net6.0\HedgedBreakout-Silver.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgedBreakout-Silver\HedgedBreakout-Silver\obj\Debug\net6.0\refint\HedgedBreakout-Silver.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgedBreakout-Silver\HedgedBreakout-Silver\obj\Debug\net6.0\HedgedBreakout-Silver.pdb
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgedBreakout-Silver\HedgedBreakout-Silver\obj\Debug\net6.0\ref\HedgedBreakout-Silver.dll

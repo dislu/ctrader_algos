@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "E1u/V84USPI=",
+  "success": true,
+  "projectFilePath": "c:\\Users\\arvin\\OneDrive\\Documents\\cAlgo\\Sources\\Robots\\alpha\\alpha\\alpha.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\arvin\\.nuget\\packages\\ctrader.automate\\1.0.16\\ctrader.automate.1.0.16.nupkg.sha512",
+    "C:\\Users\\arvin\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\arvin\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\arvin\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.36\\microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512"
+  ],
+  "logs": []
+}

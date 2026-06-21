@@ -1,0 +1,12 @@
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgeBreakout-Silver-Upgrade\HedgeBreakout-Silver-Upgrade\bin\Debug\net6.0\HedgeBreakout-Silver-Upgrade.deps.json
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgeBreakout-Silver-Upgrade\HedgeBreakout-Silver-Upgrade\bin\Debug\net6.0\HedgeBreakout-Silver-Upgrade.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgeBreakout-Silver-Upgrade\HedgeBreakout-Silver-Upgrade\bin\Debug\net6.0\HedgeBreakout-Silver-Upgrade.pdb
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgeBreakout-Silver-Upgrade\HedgeBreakout-Silver-Upgrade\obj\Debug\net6.0\HedgeBreakout-Silver-Upgrade.csproj.AssemblyReference.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgeBreakout-Silver-Upgrade\HedgeBreakout-Silver-Upgrade\obj\Debug\net6.0\HedgeBreakout-Silver-Upgrade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgeBreakout-Silver-Upgrade\HedgeBreakout-Silver-Upgrade\obj\Debug\net6.0\HedgeBreakout-Silver-Upgrade.AssemblyInfoInputs.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgeBreakout-Silver-Upgrade\HedgeBreakout-Silver-Upgrade\obj\Debug\net6.0\HedgeBreakout-Silver-Upgrade.AssemblyInfo.cs
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgeBreakout-Silver-Upgrade\HedgeBreakout-Silver-Upgrade\obj\Debug\net6.0\HedgeBreakout-Silver-Upgrade.csproj.CoreCompileInputs.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgeBreakout-Silver-Upgrade\HedgeBreakout-Silver-Upgrade\obj\Debug\net6.0\HedgeBreakout-Silver-Upgrade.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgeBreakout-Silver-Upgrade\HedgeBreakout-Silver-Upgrade\obj\Debug\net6.0\refint\HedgeBreakout-Silver-Upgrade.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgeBreakout-Silver-Upgrade\HedgeBreakout-Silver-Upgrade\obj\Debug\net6.0\HedgeBreakout-Silver-Upgrade.pdb
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\HedgeBreakout-Silver-Upgrade\HedgeBreakout-Silver-Upgrade\obj\Debug\net6.0\ref\HedgeBreakout-Silver-Upgrade.dll

@@ -1,0 +1,12 @@
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\atr3silver\atr3silver\obj\Debug\net6.0\atr3silver.csproj.AssemblyReference.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\atr3silver\atr3silver\obj\Debug\net6.0\atr3silver.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\atr3silver\atr3silver\obj\Debug\net6.0\atr3silver.AssemblyInfoInputs.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\atr3silver\atr3silver\obj\Debug\net6.0\atr3silver.AssemblyInfo.cs
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\atr3silver\atr3silver\obj\Debug\net6.0\atr3silver.csproj.CoreCompileInputs.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\atr3silver\atr3silver\bin\Debug\net6.0\atr3silver.deps.json
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\atr3silver\atr3silver\bin\Debug\net6.0\atr3silver.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\atr3silver\atr3silver\bin\Debug\net6.0\atr3silver.pdb
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\atr3silver\atr3silver\obj\Debug\net6.0\atr3silver.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\atr3silver\atr3silver\obj\Debug\net6.0\refint\atr3silver.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\atr3silver\atr3silver\obj\Debug\net6.0\atr3silver.pdb
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\atr3silver\atr3silver\obj\Debug\net6.0\ref\atr3silver.dll

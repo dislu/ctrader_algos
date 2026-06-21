@@ -1,0 +1,12 @@
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\Institution_trading\Institution_trading\obj\Debug\net6.0\Institution_trading.csproj.AssemblyReference.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\Institution_trading\Institution_trading\obj\Debug\net6.0\Institution_trading.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\Institution_trading\Institution_trading\obj\Debug\net6.0\Institution_trading.AssemblyInfoInputs.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\Institution_trading\Institution_trading\obj\Debug\net6.0\Institution_trading.AssemblyInfo.cs
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\Institution_trading\Institution_trading\obj\Debug\net6.0\Institution_trading.csproj.CoreCompileInputs.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\Institution_trading\Institution_trading\bin\Debug\net6.0\Institution_trading.deps.json
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\Institution_trading\Institution_trading\bin\Debug\net6.0\Institution_trading.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\Institution_trading\Institution_trading\bin\Debug\net6.0\Institution_trading.pdb
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\Institution_trading\Institution_trading\obj\Debug\net6.0\Institution_trading.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\Institution_trading\Institution_trading\obj\Debug\net6.0\refint\Institution_trading.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\Institution_trading\Institution_trading\obj\Debug\net6.0\Institution_trading.pdb
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\Institution_trading\Institution_trading\obj\Debug\net6.0\ref\Institution_trading.dll

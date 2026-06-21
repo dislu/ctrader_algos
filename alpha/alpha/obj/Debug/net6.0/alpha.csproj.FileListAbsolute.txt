@@ -1,0 +1,12 @@
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\alpha\alpha\obj\Debug\net6.0\alpha.csproj.AssemblyReference.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\alpha\alpha\obj\Debug\net6.0\alpha.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\alpha\alpha\obj\Debug\net6.0\alpha.AssemblyInfoInputs.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\alpha\alpha\obj\Debug\net6.0\alpha.AssemblyInfo.cs
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\alpha\alpha\obj\Debug\net6.0\alpha.csproj.CoreCompileInputs.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\alpha\alpha\bin\Debug\net6.0\alpha.deps.json
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\alpha\alpha\bin\Debug\net6.0\alpha.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\alpha\alpha\bin\Debug\net6.0\alpha.pdb
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\alpha\alpha\obj\Debug\net6.0\alpha.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\alpha\alpha\obj\Debug\net6.0\refint\alpha.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\alpha\alpha\obj\Debug\net6.0\alpha.pdb
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\alpha\alpha\obj\Debug\net6.0\ref\alpha.dll

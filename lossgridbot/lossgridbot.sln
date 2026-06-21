@@ -1,0 +1,22 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30011.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lossgridbot", "lossgridbot\lossgridbot.csproj", "{05784993-8140-405f-8bd0-caacfa3c4614}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{05784993-8140-405f-8bd0-caacfa3c4614}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05784993-8140-405f-8bd0-caacfa3c4614}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05784993-8140-405f-8bd0-caacfa3c4614}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05784993-8140-405f-8bd0-caacfa3c4614}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

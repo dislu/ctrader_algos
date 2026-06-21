@@ -1,0 +1,12 @@
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-strategy-upgrade\ladder-strategy-upgrade\bin\Debug\net6.0\ladder-strategy-upgrade.deps.json
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-strategy-upgrade\ladder-strategy-upgrade\bin\Debug\net6.0\ladder-strategy-upgrade.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-strategy-upgrade\ladder-strategy-upgrade\bin\Debug\net6.0\ladder-strategy-upgrade.pdb
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-strategy-upgrade\ladder-strategy-upgrade\obj\Debug\net6.0\ladder-strategy-upgrade.csproj.AssemblyReference.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-strategy-upgrade\ladder-strategy-upgrade\obj\Debug\net6.0\ladder-strategy-upgrade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-strategy-upgrade\ladder-strategy-upgrade\obj\Debug\net6.0\ladder-strategy-upgrade.AssemblyInfoInputs.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-strategy-upgrade\ladder-strategy-upgrade\obj\Debug\net6.0\ladder-strategy-upgrade.AssemblyInfo.cs
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-strategy-upgrade\ladder-strategy-upgrade\obj\Debug\net6.0\ladder-strategy-upgrade.csproj.CoreCompileInputs.cache
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-strategy-upgrade\ladder-strategy-upgrade\obj\Debug\net6.0\ladder-strategy-upgrade.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-strategy-upgrade\ladder-strategy-upgrade\obj\Debug\net6.0\refint\ladder-strategy-upgrade.dll
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-strategy-upgrade\ladder-strategy-upgrade\obj\Debug\net6.0\ladder-strategy-upgrade.pdb
+C:\Users\arvin\OneDrive\Documents\cAlgo\Sources\Robots\ladder-strategy-upgrade\ladder-strategy-upgrade\obj\Debug\net6.0\ref\ladder-strategy-upgrade.dll
